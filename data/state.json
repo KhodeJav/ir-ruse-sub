@@ -1,352 +1,297 @@
 {
   "telegram": {
-    "2025442005": 180334,
+    "2025442005": 180431,
     "4388653422": 2,
-    "2211787746": 34516,
-    "3744627358": 72158,
-    "1836809801": 11008,
+    "2211787746": 34517,
+    "3744627358": 72255,
+    "1836809801": 11010,
     "1694914385": 22605,
-    "1512034774": 436110
+    "1512034774": 436120
   },
   "configs": {
-    "1992729c86139ead2badda04f128473aacefbf0f4ad372b8c9f86d59bed7fc5b": {
-      "config": "vless://63c5f8b3-3d3d-46a9-ae1f-58635cdaf891@185.121.179.122:443?security=reality&encryption=none&pbk=wpZDT_592emHu309qN-7-qceofbMJzoAdIx9m9RFJGg&host=--v2rayNplus--v2rayNplus--v2rayNplus--v2rayNplus--&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=de.stream-node6.com&sid=98753667b2406829#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "298ca70aa5886162dfbee6ade2d1e2a2eb11aec0f1a17dcb708084229784bd17": {
+      "config": "vless://40cc9b52-25b8-4cd5-8b45-715ae26e6baf@sc-thenetherlands1.09vpn.com:80?path=/vless/&security=&encryption=none&host=sc-thenetherlands1.09vpn.com&type=ws#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/filembad"
     },
-    "8cf40819aa4ef513367767122228730d1cb301f0bd6d46a2a1db1c24182d8cf4": {
-      "config": "vless://69c3a4db-4581-4d4a-a747-a0d4a143b98e@game.celvixo.ir:2087?path=/&security=none&encryption=none&host=cp.xelzano.ir&type=ws#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "08f64dfd74750148c170fef3f8a413bee078c854801e9d1e63089e77a39f8b79": {
+      "config": "vless://20b206e2-ecd8-4f4d-8c98-3f2f482c9cc0@free.alphasubnet.ir:46517?security=tls&encryption=none&insecure=0&headerType=none&fp=chrome&type=tcp&allowInsecure=0&sni=free.alphasubnet.ir#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/filembad"
     },
-    "7a0ed270020b86589a66a6d045d6ede41fa3631d5486b41c5ff4302bc745fc89": {
-      "config": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@nl-egl-1.opentun.net:8443?mode=gun&security=reality&encryption=none&authority=www.bing.com&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&fp=chrome&spx=/&type=grpc&serviceName=opentun-grpc&sni=www.bing.com&sid=be7988e8#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "eff1d5ad0625aca28fa3736d461ea4b421428f93e7e15f8819b9ed31d4b4ba2f": {
+      "config": "vless://95835c49-294b-4765-001a-b2220d6ea0c6@game.celvixo.ir:2087?encryption=none&host=cp.xelzano.ir&path=/&security=none&type=ws#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/filembad"
     },
-    "53cd87698e1c9a298425954e9239f51a02e20993209cddfebdb0f10932192a0b": {
-      "config": "vless://faf1e445-794c-4c2d-8838-ccd886c99e8b@de-fra-2.opentun.net:443?security=reality&encryption=none&pbk=6B80eGvZTu3nok29MYn4INX5PGYYreEMi_Y6uuxVaBA&headerType=none&fp=firefox&spx=/&type=tcp&flow=xtls-rprx-vision&sni=www.bing.com&sid=be7988e8#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "42a27103ca0a8c04bb2630a48bff215096a14209e0715052096a461baa47c113": {
+      "config": "vless://525d0004-f81a-49bb-bfab-4fe8e1a8b1ae@tr.subscriptionservice.ir:8443?security=none&encryption=mlkem768x25519plus.native.0rtt.i-mCIgozdUXjdnvwa_1h7C1tM-A4lq45e1XfJTCQawk&host=play.googleapis.com&headerType=http&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/filembad"
     },
-    "99a414b2c25438a32dd3e7a773d22338f7dfa276c1cb0e002bf6308ab24934d8": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.188.78.80:443#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "ba9a3644aaa77d13776233738d1d140074a927fcbc467c026cf1d30c89e53d19": {
+      "config": "trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@66.163.127.155:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=indyourperfectremotetechjobfromthecomfortofhome.com#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/filembad"
     },
-    "7403b683a8ab6902f99d9f025f09e2d5d4285241dcd6de602bd98e2890668e61": {
-      "config": "vless://c7196da3-6ee1-000f-a7c9-36a56674a997@cdn.vsida.ir:25565?security=none&encryption=mlkem768x25519plus.xorpub.0rtt.dwSkNdbXii8htE3T4kDl81g_3ozHUEAbwjXqwhI3V0g&host=chess.com&headerType=http&type=tcp#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "5fab39c3cc6f42a3411d9bdeff7ff1b1083a412bbb3fc5b08ddddc8366cd3258": {
+      "config": "vless://5b716e51-489e-4e97-b5c8-dd10803eff93@188.114.96.6:443?host=snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.dev&path=Telegram+channel+:+@pandavpntc&security=tls&sni=snc9ne2f7zclhn5uzth7hcfgsrnympmmrnej7w2uzdjtsyt2fssssssssssssss.n0xp4ed8mc.workers.dev&type=ws#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/filembad"
     },
-    "2ec2f2855b69ca2341dfed567e851657e075838999297f66a6f242826b853c60": {
-      "config": "vless://9fb116d3-3703-42a1-98dd-68824beace07@afshin.daltoonserver.ir:330?fp=chrome&pbk=x8U_rnyU2FP0EmB7YJ7tbpJOT5JF1f0L6pPUbTnFljg&security=reality&sid=9123&sni=updates.cdn-apple.com&spx=/839953353d44f9e#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "0f13a6644a6cd0a9b2aaf938d5a5dceb9e35650972041060e711ea721a61283f": {
+      "config": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@upload.plumstatic.com:443?fp=chrome&path=/ws&security=tls&sni=upload.plumstatic.com&type=ws#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/persianvpnhub"
     },
-    "38ec629661b1c654ba7048822f511a11f0718820b62d040a9bcfd9ba226e0613": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6aG9QOGZ0elB0VGRteGpIc01ybFVVZnR0TmtpMTRCeS80SWpPQmw4bUYwbz0@89.127.4.25:443#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://t.me/FreakConfig"
-    },
-    "38f47b88e8aa905a57ddaa7891df953a0372e4564741470a2b18659e9d2a1ac4": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppVmQ0X2d6U1NSTFRwbHA3Yjd4ZUNYU2w0WHNsdVRpcA@trtn.fusetea.ir:4050#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://t.me/FreakConfig"
-    },
-    "feda291bd5423b21f1c4ad7cceb2b7d95a43f2c1da429fc4a11b9ddeb9df5ce0": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpvWklvQTY5UTh5aGNRVjhrYTNQYTNB@82.38.31.35:8080#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://t.me/FreakConfig"
-    },
-    "bc45f1bc347f2442b4c1e494b8f1593c802e5912d8b9946acac3219c5a82f97c": {
-      "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://t.me/FreakConfig"
-    },
-    "6aed14a095e19359f92c16acb3af00202d86ef3a93ace5fde4de5c08b004f8e1": {
-      "config": "vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?path=%2Fvless%2F%23Farah_VPN-65&security=none&encryption=none&type=ws#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://t.me/FreakConfig"
-    },
-    "43396e387dd450d6d77d9b825565c115f729f64456e8d10aa2f5db0c01b4f9b8": {
-      "config": "vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?path=/vless/#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://t.me/FreakConfig"
-    },
-    "f903b6c6e5b9d2d8365003c96a9c1ca12a130af48f6cc13a9accd6b855df9bb7": {
-      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@38.91.107.57:19999#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "899f6ff0146b9d95be062eb9c552030cd1c9587faf8d22d76acf4c0fddb484fa": {
+      "config": "vless://3878cfe7-36be-44d3-916d-08eb1ae0cec0@n-eu-oidh.amberfieldtech.com:9443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=BSTPquAsnsvB1y9zVfljcvDGPpZFPk6RjAOxrDrhrRw&security=reality&sid=f0e7bc9cbdf5eab3&sni=cdn.jsdelivr.net&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "dda392acace7351bf46efefe743feba3b39311744c22a0fb8cb7f0e47d5c4886": {
-      "config": "vless://445e70a4-17e0-4030-87ad-9772172f04b1@167.233.187.38:1050?security=reality&encryption=none&pbk=bNpg56GtTArrVyrnonNlMA-3JyYIAFATdgsH_wn0gmc&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.linkedin.com&sid=4ea6a183#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "d5c43a1854d26b96f914ba3b29b61eb2a1f932379560e4015cc8b75642662976": {
+      "config": "vless://bee52362-4183-42c5-b065-d3a3f344d00c@p2real4.greewebservices.ir:1340?security=reality&encryption=none&pbk=xQnXh5EfPDhcEBB7rRiLca33GYrMEeUa35domLL_yA8&headerType=none&fp=ios&type=tcp&sni=play.googleapis.com&sid=9b60d3#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "443132e6b41b4b19721bc9dfd7e3434b38920090bee5fb4a09b54514a24d550e": {
-      "config": "vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@144.31.131.7:443?security=reality&encryption=none&pbk=jDJepHUL5sNTG9eiCtsWLZPrkTPDsMZUj_Yguscl0S8&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=by1.nfnpx.online&sid=9169314a19131b2f#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "82121cfb44734237bb1fb64c9376ab0db985edee907ee25170a387f1bfcccb04": {
+      "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.91.127:22222?encryption=none&security=none&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "8b9aa851ce8085803830784a2e7e3749f873b72de9b93e73192b581498c5923d": {
-      "config": "trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-it1.251313.xyz:443?sni=www.cloudflare.com&allowInsecure=1#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "4c5b6d3c216cb9ef7f07a758941aa64eb681d76e13290af581512e4f75a44719": {
+      "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.91.127:22223?encryption=none&security=none&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "372598de156b5b6060485249976fb28e230af3373dd10b17eaaf6f549be75dd5": {
-      "config": "vless://9efc2a45-5c47-4c3f-becc-cb9c5301c64a@chatgpt.com:2053?encryption=none&security=tls&type=xhttp&headerType=none&path=%2Fxh-cdn&host=arzooni.vezzeee.com&mode=auto&extra=%7B%22scMaxEachPostBytes%22%3A%22262144%22%2C%22scMinPostsIntervalMs%22%3A%2210%22%7D&sni=arzooni.vezzeee.com&fp=chrome&alpn=h2%2Chttp%2F1.1#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "d5643eb0bf14bf6c501e1630dfb71d094c43bdfc1e0a4d004b19c0a3014b9c63": {
+      "config": "vless://e4514801-0d5a-42ba-869f-39bd605aef9e@3.9.91.127:22224?encryption=none&security=none&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "a4fe25dad1eda5b8b3cde4d2fdeeb252ddcc0e30f6a85be5d1c9be9d936a9ec1": {
-      "config": "vmess://eyJhZGQiOiAiMTA0LjI2LjAuMSIsICJhaWQiOiAiMCIsICJhbHBuIjogImh0dHAvMS4xIiwgImZwIjogImNocm9tZSIsICJob3N0IjogInYycmF5MS5kb3phcHAueHl6IiwgImlkIjogIjYwNDQxNTQ4LWI2OGUtNDNiMi04MTkxLWUzYjg4NGJlNGIzYyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvbE1uc1pVTjQvIiwgInBvcnQiOiAiODQ0MyIsICJwcyI6ICJcdWQ4M2RcdWRlZjggQHYycmF5X0RhbGdoYWsiLCAic2N5IjogImF1dG8iLCAic25pIjogInYycmF5MS5kb3phcHAueHl6IiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICItLS0iLCAidiI6ICIyIn0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "25036ea0ba365cdfb58f868e14ee2df6a7d6b2b01967572fc68aae3b28ea4715": {
+      "config": "vless://1424f95b-c05f-43c8-b43c-6eb6c8f87066@185.248.143.193:443?allowInsecure=1&encryption=none&flow=xtls-rprx-vision&fp=safari&security=tls&sni=guoshuaitkdg2.chujunwenhua.cc&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "29d826a897f688ec1dfa401ba2dd7c99b9ce3ff47633009bc671e399c34bc963": {
-      "config": "vless://0e1901cc-77b0-4415-b17f-bb2cc45a9a4b@frn10.mobileemdad.top:443?security=reality&encryption=none&pbk=PjR-SM4fOm2fY4mTqWoqZDRyxontvpailM0gBqUxlUQ&headerType=none&fp=ios&type=tcp&flow=xtls-rprx-vision&sni=delivery.mp.microsoft.com&sid=377d#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "7afd742683b0b1a508236d6674293bbc16db2e5e194641a4af5fb248ef88bbc0": {
+      "config": "vless://e894c08a-fecc-46f5-bf03-c95d0274c79d@lesson7.schoolpizorbz.xyz:443?type=tcp&security=reality&flow=xtls-rprx-vision&sni=lesson7.schoolpizorbz.xyz&pbk=GOhYUjECeb39wHy3zMCWD60tuP2cV3cbONurnmo5TQE&sid=2e3656d5425ca623&fp=firefox#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "7f3d8814832ce079149dc5e17bcb46377e3ad6ad105ee2dc17dc5e75c1ea781f": {
-      "config": "vless://326145ce-3a76-410d-9c40-6b1e0efcc3e8@fr30.enzonic.com:25707?path=/&security=&encryption=none&type=ws#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "d678e9f27c0b889c79d62406e91c0bd6223b79a2f7b2b84b9cd90677f598428b": {
+      "config": "vless://3d8554fe-5048-49cb-851c-b5f7074dd83b@vde.b.qaz.it.com:9543?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=storage.yandexcloud.net&fp=firefox&pbk=M6Ck7wUfOLhQl4582CBnaXwscPEP6SCpdEkUDzoj4Fc&sid=123abcdf#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "23ffd49f3b2609e6562169690e8ef4fc5d4ed3b67b2deab3e997dcbb0928b624": {
-      "config": "vless://2d6b68d0-8376-4338-8225-db1c8226a6eb@8d3887t.nl25.h1clayd.shop:443?security=reality&encryption=none&pbk=U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM&headerType=none&type=tcp&sni=8d3887t.nl25.h1clayd.shop&sid=3c32e1d148f1b29c#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "2e69d551273db1b589f7567fb31c9527a58e1f05c76073570987d696d1bc661e": {
+      "config": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@188.114.98.0:443?security=tls&type=ws&path=%2Fws&sni=dl.plumstatic.com&fp=unsafe&host=dl.plumstatic.com&cs=TLS_AES_128_GCM_SHA256%3ATLS_AES_256_GCM_SHA384%3ATLS_CHACHA20_POLY1305_SHA256%3AECDHE-ECDSA-AES128-GCM-SHA256%3AECDHE-RSA-AES128-GCM-SHA256&fm=%7B%22tcp%22%3A%5B%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%22tlshello%22%2C%22length%22%3A%2210-20%22%2C%22delay%22%3A%2210-20%22%7D%7D%2C%7B%22type%22%3A%22fragment%22%2C%22settings%22%3A%7B%22packets%22%3A%221-1%22%2C%22length%22%3A%221-3%22%2C%22delay%22%3A%225%22%7D%7D%5D%7D#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "ee94876afd5d14fb81c213bc87f58aa8001dddff063283488a340dc1cc6da9a8": {
-      "config": "vless://f7b5d933-d966-46f2-bf16-7824eeb41dfc@193.233.127.196:8445?security=reality&encryption=none&pbk=mv_C6anmb0xLo3au9iO2ScAXg6VUM2e-44mRk76yhhs&host=/?Telegram---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP---@pirozi_ArGaP&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=nl03.oasisv.su&sid=e632bdae512b4ccc#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "bf85a414e409d6bc18f9ba2170454ddcfba113432610a25a505e14ff204d9fa2": {
+      "config": "vless://a4b069f8-c87a-424a-a196-46743963f06c@85.137.249.92:443?mode=stream-one&path=/v2/config/sync&security=reality&encryption=none&pbk=8ySyDJeaCzaicFw-as_ifI-bIwhtZVW4s9GWPmkg_DQ&host=big2.monitoring-msk.ru&fp=firefox&type=xhttp&sni=big2.monitoring-msk.ru#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "87680f7822faf77a41b309e83df8e9a3217017ed0f14841176859e532bf3e384": {
-      "config": "vless://9efc2a45-5c47-4c3f-becc-cb9c5301c64a@chatgpt.com:2053?encryption=none&security=tls&type=xhttp&headerType=none&path=/xh-cdn&host=arzooni.vezzeee.com&mode=auto&extra=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "95001d341407f146aab6aff484d5e497047cda1770f4c09158119b111379cfc2": {
+      "config": "vless://eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf@188.114.98.0:443?security=tls&type=ws&path=/ws&sni=dl.plumstatic.com&fp=unsafe&host=dl.plumstatic.com&cs=TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384:TLS_CHACHA20_POLY1305_SHA256:ECDHE-ECDSA-AES128-GCM-SHA256:ECDHE-RSA-AES128-GCM-SHA256&fm=#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://t.me/v2ray_dalghak"
     },
-    "5fe27df9d3e8355607bc207a67cef9e59074f05454c62cb96044231d460882fe": {
-      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@185.176.204.18:19999#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "f6a4c497062ea02809d7e0550a597e3656a22563c5da3e941c20f0e5c0c0a786": {
-      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@185.176.204.18:19999#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "55e124ecc804a86341d3e90c81ccbc4a141ab53e523e6596b39f8a1aaa478788": {
-      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.40.57.134:19999#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "b5eb32cc37e2bdcbfe93b3cc28099147774a94f5ebfe137e8ff8fff9bd859e53": {
-      "config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "9906ae1e3c4a9475f4a9a1093a25c63aa38bcc945171c3cf009aa69bf9d033ad": {
-      "config": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.78:8388#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "4a95762ec4661f4e4f2cb12ebd09eb46428bda5715a69f57a3d60c149bededf7": {
-      "config": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@200.102.179.179:8388#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "885b4a67d5025e4f23c925b6e2d57b7c450b2dd06208bd35331e082c05bd4d28": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "c4962116963fe9008e55a9bd9b3cd529804cd7635c0fca4ce8f2a24c1f4e34cc": {
-      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiWmlra09WcG5Cb3QgfCDaqdin2YbZgduM2q8g2YXYrti12YjYtSDYrNmF2YbYp9uMINmIINin2YbZiNin2Lkg2YfZiNi0INmF2LXZhtmI2LnbjCIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "eb238e2b12da0c17f481a83c5d24ec295b731ad3c808714c67863f3dab0b668f": {
-      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAdnBuYmF6Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIifQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "f4b81db624e0ba49ac260206575b4167ca8201c364ed542aa481e33c689b805d": {
-      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiJAdjJyYXliYWF6Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "1f161d5b1c186dda2ed1a81690d0ab7d3489b8afe410c7308c1182db4948e392": {
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@185.176.204.18:19999?#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "0f5d5900659a3efd5e6217f3a1de3ad7a8a6b2d9e3b771f2959e3cf5560f4282": {
-      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IjM4LjExMC4xLjI0NiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IjM4LjExMC4xLjI0NiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "3b730ba537498d1a26d1fb01f3631f8033344c57fdee3bd03be7492b40717c53": {
+      "config": "vmess://eyJhZGQiOiIyMDAxOmJjODozMmQ3OjFhOTo6MiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIzYTk2NmQyMC03YjlkLTQ4Y2MtYmEyYy04ZDM4MTYxYjZkM2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvZ2l0aHViLmNvbS9BbHZpbjk5OTktbmV3cGFjL2ZhbnFpYW5nIiwicGNzIjoiIiwicG9ydCI6IjE4OTAxIiwicHMiOiJTZXJ2ZXIgMTA3Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
     },
-    "6d95e40248532f86d81379c4dcb5b5bf6ebc446127084b8a9b08aa437f8746f8": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppUlFtSWtzd0ZvNU1mMUljcURIZUwzZ3lCMFpZTDQ5Zg@82.152.132.211:8044#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "471fafcb449c25bf1c90f922de044a90caa5b1fb98525dfcfb5a44f0292b237a": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
     },
-    "71f2bf25a298c30738b2d7c8dbf6855922cac127511ded2fbcac08b1c4bd901a": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.184:8080?type=tcp&headerType=none#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "596926ed47faf789987dba2361bd9b1424d9d641054ffb8f114cd0d505fa0380": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.208:8080?type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
     },
-    "8d77cda7d99392469c2b9558f635464878c4d738ef87f874bdcadc9b2fb0019d": {
-      "config": "vmess://eyJhZGQiOiIxNDkuODguMjMuMjAyIiwiYWlkIjoiMCIsImhvc3QiOiIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsIm5hdGlvbiI6IiIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6Ilx1ZDgzY1x1ZGRmOFx1ZDgzY1x1ZGRlYyBKb2luK1RlbGVncmFtOkBGYXJhaF9WUE4gXHVkODNjXHVkZGY4XHVkODNjXHVkZGVjIiwic2N5IjoiYXV0byIsInNlcnZlclBvcnQiOjAsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJza2lwLWNlcnQtdmVyaWZ5Ijp0cnVlfQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "66ed968d3ecb5e97b28ce7a0c31b6282fe7d5c3eeb513cb4bfdfb42591be67f9": {
+      "config": "ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@193.151.160.9:19999?#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
     },
-    "e7e380d6e69506ec35f18fb3609eb0c068f22c1f3fdd2a5a58ab3095ba91881d": {
-      "config": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJzZXJ2ZXIyMi45OTY2MzM4Lnh5eiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii9zZXJocmRmdHNoZz9lZFx1MDAzZDI1NjAiLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBGYXJhelYycmF5ICIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "f0ec7b33cdf2ae754b579c421d390ac205572bc6f7eb2e720a6f7e8936d5b34f": {
-      "config": "vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJARmFyYXpWMnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "73078b9b24dd814c9429ee2b4d528b02b02d15b93f3b06f4b27afa32041ec6d5": {
-      "config": "vmess://eyJhZGQiOiAiODQuMTcuNDEuMiIsICJhaWQiOiAiMCIsICJhbHBuIjogbnVsbCwgImZwIjogbnVsbCwgImhvc3QiOiAiIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJuYW1lIjogIlVTIFx1ZDgzY1x1ZGRmYVx1ZDgzY1x1ZGRmOCB8IEBSYXlkaWthbHggfCAyNjcxIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIvIiwgInBvcnQiOiAxODAwMCwgInBzIjogIlx1ZDgzZFx1ZGQzNUBjaGlsbGd1eV92cG4iLCAic2N5IjogbnVsbCwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogbnVsbCwgInRscyI6ICIiLCAidHlwZSI6IG51bGwsICJ2IjogbnVsbH0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "d66268af8071495c4d26b02671988dda5faad443a8bcf17ee81b57b0811fa57d": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.205:8080?type=tcp#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "06d7931d88f3429aabb611847a1dde66b562420e7bc032272a4d227fab5ee583": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "b3369ee728c14539ae6046976d1d3ad551a61361aa2ee9bb4eb541942e369011": {
-      "config": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjowLCJob3N0IjoiYmoxYWEyenlqeHlhbXl1ay52LjNkbnMudmlwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiL3dzLXZtZXNzIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwn4e68J+HuDAzIHwg4pqhVGVsZWdyYW0gPSB0Lm1lL2V4X3Byb3hpZXMiLCJzbmkiOiJiajFhYTJ6eWp4eWFteXVrLnYuM2Rucy52aXAiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "c650bd035f6ff8d3d3340c7531c5acecff88b2c3236c8db20d4cc0970249f08d": {
-      "config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@62.93.166.168:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "6b1a71f962609f3ca9aee4ac5cfa101135faadc30704500902dbb30ece2108b5": {
-      "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.10:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "9d6cd15c53d7823e3157630478d6cd66621622117b3a0e2f1e73a2e433a3ec07": {
-      "config": "vmess://eyJhZGQiOiI4NC4xNy40MS4yIiwiYWlkIjowLCJob3N0IjoiYmoxYWEyenlqeHlhbXl1ay52LjNkbnMudmlwIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuYW1lIjoiVVMiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiL3dzLXZtZXNzIiwicG9ydCI6MTgwMDAsInBzIjoiIiwic2N5IjoiYXV0byIsInNuaSI6ImJqMWFhMnp5anh5YW15dWsudiUzZG5zLnZpcCIsInRscyI6Im5vbmUiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "6a4545aa65c506e2316d1adec21c1d54cc28714727cda7a792ead0a73acda22d": {
-      "config": "vless://48ff2b70-e180-582f-8866-d9a2edeed5f5@62.210.91.2:23576?security=reality&encryption=none&pbk=1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=fuck.rkn&sid=01#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "7f64c044f6e3e5c7d9faa51854f2b29fea611fb944f8b644b2d14ab4a92ec3ae": {
-      "config": "vmess://eyJhZGQiOiIyMy4xNjIuMjAwLjE5OCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJuZXQiOiJ0Y3AiLCJwYXRoIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiLwnZed8J2XvPCdl7bwnZe7IOKeoCBAdnBucGx1c2VlX2ZyZWUgfCDwn4eo8J+HpiIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiIiwidiI6IjIifQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "280e13161279f82fc57095823770b10c5696393165208f2bbce62f2cbccfc02a": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080?type=tcp#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "71eab46b539c9c01a35ccdb4a37920af30ee92d59989293ee5792b2531d6931c": {
-      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkNoYW5uZWwgOiBAcHJveHlfa2FmZWUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
-      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
-    },
-    "b701bd627a7405c337cfbde046520dd23c8bb6718843ebb9066cdd71ebee8861": {
-      "config": "ss://YWVzLTI1Ni1nY206aXR6dnBuQDMyMQ@184.107.106.77:8388#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "220eaa3400b22b758a3488414c2a89478cd0821f9466cb65f5195643b71ba21a": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080?type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "a97d875c3727833dcf9e10189b0c1cd89309603ca818e84d3c58cdabb7eee277": {
-      "config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "5a8e35117fb601227e19b04734d5b974491b625ba08f67ef8e9c0b50cc27e049": {
+      "config": "ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0@213.176.92.148:40647#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "a0979cd6c59d3c08090cfea6155851181f3906b56afab1c8cee08aba684769b3": {
+      "config": "ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ==@82.38.31.218:8080?type=tcp&security=none&headerType=none#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "d6df2c94bebff3ea3b2041b8d50c4fa6b593c123d36ea7b8f916b98febe7bca3": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.176:8080?type=tcp&headerType=none#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "bfd4378a36a9082b0d980c5149d79f186900dc35b7c033da6e867dd84d42dbf1": {
+      "config": "ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ==@82.38.31.189:8080?type=tcp&amp;security=none&amp;headerType=none#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "8207f8a9c03e7ea8265720ededcc850353b17c94e8042a197d2b764b5e884784": {
+      "config": "vmess://eyJhZGQiOiIzOC45MS4xMDcuNDkiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi2LPYsdmI2LEg2LHYp9uM2q/Yp9mGINmIINm+2LHYs9ix2LnYqjogdjJyYXl2cG5vQCIsInNjeSI6ImF1dG8iLCJzbmkiOiIzOC45MS4xMDcuNDkiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "24b5404c5d8f3991b53b6cab335d3399bcb9af28bf26f1266a0ad14da40f785c": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.218:8080?type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "f39b120434ee221091c8fe7d2dab60687f6401d034a7edb4eb34c05002e5a88a": {
+      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IjM4LjExMC4xLjI0NiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "b698209d1d218e17fcd89fa8fe96b6bcd1ab006e97db27516afe60665d84bfc2": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.199:8080?type=tcp&headerType=none#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "2d6688fd1c2c8fff553ce71d68653571644879caadb771e0acf64bb2fd80a1a6": {
+      "config": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@45.144.112.55:443?security=reality&encryption=none&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=c39cc7310a#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "16aeaebe7d9fce7e7eeb48eca069ebbc3ffa997a0f7151df47740a28ca035e68": {
-      "config": "ss://Y2hhY2hhMjAtcG9seTEzMDU6b1pJb0E2OVE4eWhjUVY4a2EzUGEzQQ@82.38.31.46:8080#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "1b4e5c23d0023e505e8811a03d1716896194892fc0e788b1e34fd875bc3a3411": {
+      "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJyYXciLCJwYXRoIjoiIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJARmFyYXpWMnJheSAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "2f3707b033aad874b79cdd8efbb18d0e8857c5975bee6f0543687654458010fd": {
+      "config": "vmess://eyJhZGQiOiIxMzQuMTk1LjE5Ni4yMTEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicG9ydCI6IjE4MDAwIiwicHMiOiJDaGFubmVsIDogQHByb3h5X2thZmVlIiwic2N5IjoiYXV0byIsInNuaSI6ImxlYXJuLmhlYWx0aGNhcmVqb2JzaHViZW5oYW5jZW1lZGljYWxwcm9mZXNzaW9uYWxza2lsbHN0b2RheS5jb20iLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "bbc63dcb7d03260b384c82138e62fe6303ba4a8cbe639f95aab3e9934ece63c5": {
+      "config": "ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.189:8080?type=tcp&headerType=none#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "746c1357f0b8b3ba62c32875acf81b433efbd365ccfe8762f08cb2adbf4196ce": {
+      "config": "vmess://eyJhZGQiOiAiMzguOTEuMTA3LjQ5IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImVjaENvbmZpZ0xpc3QiOiAiIiwgImVjaEZvcmNlUXVlcnkiOiAiIiwgImVjaFNlcnZlcktleXMiOiAiIiwgImZha2Vob3N0X2RvbWFpbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsICJpbnRlcnZhbCI6ICIiLCAibGVuZ3RoIjogIiIsICJtdXgiOiAiIiwgIm11eENvbmN1cnJlbmN5IjogIiIsICJuZXQiOiAidGNwIiwgInBhY2tldHMiOiAiIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiXHVkODNkXHVkZWU5XHVmZTBmIEB2MnJheV9EYWxnaGFrIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mci/sub_1.txt"
+    },
+    "0611971b59c1c88fc08f5ad7a3864f417210508de9395fca222720a3da51cf05": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpTV0JKMmVPQ3JMSmtBQUE@136.176.66.193:443#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "f50c3557a890a31d3818b5adfb03e7a7e4567ff480b2439fb6bb555990f9a181": {
-      "config": "vmess://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiJ4bWZobHB5LmNvbSIsImlkIjoiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxMjcwIiwicHMiOiLwn4ep8J+HqvCdmY/wnZma8J2ZofCdmZrwnZmc8J2Zp/CdmZbwnZmi4qu4QPCdmavwnZ+u8J2Zp/CdmZbwnZmu8J2ZifCdmYJf8J2ZiPCdmZbwnZmp8J2ZqPCdmarwnZmn8J2ZniIsInNjeSI6ImF1dG8iLCJzbmkiOiJ4bWZobHB5LmNvbSIsInRscyI6InRscyIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "deafd398886fdfbb96ea504b95fce67542d9b8f41b878ec6397df2a81bde8530": {
+      "config": "vless://03fcc618-b93d-6796-6aed-8a38c975d581@216.106.187.170:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "7b6430eafa8d0dc977bc773d835e50c93a40bb3fbd2e820a28bd366703d428a4": {
-      "config": "vmess://ew0KICAidiI6ICIyIiwNCiAgInBzIjogIkNoYW5uZWwgOiBARGFpbHlfQ29uZmlncyIsDQogICJhZGQiOiAiMTU0LjQ3LjE5LjIyNSIsDQogICJwb3J0IjogIjEyNzAiLA0KICAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwNCiAgImFpZCI6ICIwIiwNCiAgInNjeSI6ICJhdXRvIiwNCiAgIm5ldCI6ICJ0Y3AiLA0KICAidHlwZSI6ICJub25lIiwNCiAgInRscyI6ICJ0bHMiLA0KICAic25pIjogInhtZmhscHkuY29tIiwNCiAgImFscG4iOiAiIiwNCiAgImZwIjogIiIsDQogICJpbnNlY3VyZSI6ICIwIiwNCiAgInZjbiI6ICIiLA0KICAicGNzIjogIiINCn0=#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "bd4b1890b01188e90219b3cc86722dc003e63e1d091edcd8624a4e233592ec1c": {
+      "config": "vless://30371d35-af2a-4ed4-a7c7-d45a03a37a4d@72.57.78.170:443?encryption=none&fp=&mode=auto&path=%2F_next%2Fstatic%2Fchunks%2Ffca6e13b84a56e74-47a74c7d.js&pbk=AzPKg6bNSyxN9wWNYPbYKtxbh6z4OxyryhNoa_U-u2Y&security=reality&sid=fced7dc1d1f38b1e&sni=www.samsung.com&type=xhttp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "3b9df0858e582c973bb1fb708586e44c6b6d7db6d26aa117cbe40cfd3007b98e": {
-      "config": "vless://c23c9520-ae93-4380-8328-921fd7bedc5f@45.145.56.45:443?mode=gun&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&fp=edge&type=grpc&allowInsecure=0&sni=45.145.56.78#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "3c23f57cde6ce54b8b4401e5f3ef670d7dae8e11260ee366138c89e848fef981": {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6K1N3dXdzN212UjRwYkE2alhRTUQyak5QZzBBOXhYL096dSthSFlUTWR2Zz0@15.224.208.106:443#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "c6f85ddec037590bc4fe1a5899513c65961842527587259a2647a97f2b655aba": {
-      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.215:8080#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "af0abb7fffd25eaa01baf114fd2c97070c55e9694f9b7024cb958406438c1f10": {
+      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ii8/VGVsZWdyYW0tLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQtLS1QTEFOQl9ORVQiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIvIiwicGNzIjoiIiwicG9ydCI6IjE4MDAwIiwicHMiOiJARmFyYXpWMnJheSAiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoibm9uZSIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "d1a42db63b176625d07063b74335d8f4b88151ffafd27567d271ebc8f07f68eb": {
-      "config": "ss://YWVzLTI1Ni1nY206dFFFQUE3Ny1reDBjaXFoLTNsdV9wSWxE@138.201.189.65:1080#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "232ea4bb511c81bc6eb13b1e96e35712e7916c961eb2e17df740eeaac516b447": {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@54.75.72.31:443#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "bae91be456bea2e9ea2b4438d5ad6aee46b75891dc656c664a64c56a031ca84a": {
-      "config": "vless://06fcc3c9-1853-4eaa-8ba4-de6b9a798939@109.122.195.183:25565?encryption=none&fp=&mode=auto&path=%2F&pbk=SH1_0D6JE-K7bwRHK8vQGfFWv19R9vTH9IBrFm-VfWo&security=reality&sid=fdf99d671c6af0&sni=www.pinterest.com&type=xhttp#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "fc41c00908d997c53ea38d693cefbc4e982872a994f969670c24453afbea8c7f": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpCTkR0VTkxeDhlT2dleEg5Zm5rV0FBPT0%3D@62.60.217.179:5201#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "c8171d222da8d2050b8d8234cd4ad67ef765035e39976531897a6e1053fc6fda": {
-      "config": "vless://9f0831c9-913f-42b4-aa6b-fe0cd728a152@194.93.61.228:2443?flow=xtls-rprx-vision&security=reality&sni=nl2.hys.braidx.tech&fp=firefox&pbk=dGvuz-qWbuDIWpKLQWN_Q7fpY7yKmV-6pWGsEJDlsko&sid=e24a307fc0080d93#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "43ed323db66e6e0a4d15bf0f56bc4e9d28a2877b9891999377dbff8f7225cfb2": {
+      "config": "ss://YWVzLTI1Ni1nY206cEtFVzhKUEJ5VFZUTHRN@15.204.247.206:4444#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "e104021d5378a429e6c700bd1e1e4109e0442dac13e26a67105fd35fe66ebe47": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6MEY4R2hIL2pEMjdPaStmYVYweHc0Y05jdjdWVlNhWHI1WldkVXhFZVBoRT0@34.242.236.69:443?#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "f0cc8c2b218ca1e7f7e51239845f848518705694b9370df9236c09a08f4813a4": {
+      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.143.251:443#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "3b3e9e795fc3ef86e54c731afbedff0ca25029b1133d097a2fb2b9d8640bff38": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.220.83.236:443#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "7ed97ede49665308a1659ba2a1f2535c2ae25394abe62be3aaad4ca5468b804e": {
+      "config": "vless://95580a09-cce7-4b62-af74-a514083ba9e4@31.77.144.255:8444?encryption=none&fp=&host=www.amd.com&mode=stream-one&path=%2Fxh&pbk=jgf0wWpgkEJZzu9wu45Ms33SNZpibtx507rpvzfz3mQ&security=reality&sid=635a76c25a4b1820&sni=www.amd.com&type=xhttp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "e093ee6c3f66feba569ae20ffc18a9f8002e919acc7c8824cac8ad375d305af5": {
-      "config": "vless://c1e03378-a52a-0002-898a-1edd57c26ed5@94.185.83.38:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=brointelengence.com&type=tcp#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "bbafed5ce474b368328694f1cca0add85768f6b41ff17e17d346edcc0f6d22b8": {
+      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoicmF3IiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiQEZhcmF6VjJyYXkgIiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "29e1bef17b3e47577eed741867ad06de54b09737d3e70808503a6d835442af79": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.96.89:443#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "a34309d51950618808a725755a6683ba89658c6b07c16e23b7f199d0f6469474": {
+      "config": "ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.198:8080#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "7f2b9e5c25f91b1a00f35fb90a92221a372a215cccd05df5228016323f5f7be7": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@8.209.72.224:443#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "f4cb86c8360d6ed1108027dfae7465092633bd53e18d126db97f08e4bc5a0541": {
+      "config": "ss://Y2hhY2hhMjAtcG9seTEzMDU6azFkQk9tT0I0b3FpN1VtcDM3YTFiUQ@82.38.31.178:8080#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "577b476c139ba213a7e4ccbb827b44fb98d932def0a4b36ccc09e016732aa626": {
-      "config": "vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?security=reality&encryption=none&pbk=N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k&headerType=none&type=tcp&sni=6d0d3ct.se5.h1clayd.shop&sid=5d790b096b251cd7#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "4fbf605bc5eaf4b6c4216165335f6024089e170dc32a876aa4ca1f863edbf335": {
+      "config": "vless://cc84e386-b814-4cc8-bef1-a0732da9a6b3@170.168.43.28:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=vKicZlVpd7651wM2KZDhGiltH0Hip9US32q83VQYMiA&security=reality&sid=c8ac2d3510a3907b&sni=betmenvpn.store&type=tcp#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     },
-    "8f4067172d3c4aeb5fda517114f566fe4b6779d99795acbc157ba24468c6d2d0": {
-      "config": "ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6OHlPM0FOV2VmdXVHczFsUktYRUNRQTFGRWh4bFdGVjJwcFFNY0JhWm81WT0@47.254.169.3:443#Telegram%20%40iR_Xray",
-      "created_at": 1796679930,
+    "1a545d2cba8c5091c211de17d9d3864f12caa0c1358929ced9df1513dc3f8b96": {
+      "config": "vmess://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6Ii8iLCJwY3MiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBGYXJhelYycmF5ICIsInNjeSI6Im5vbmUiLCJzbmkiOiIiLCJ0bHMiOiJub25lIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
+    },
+    "c2894c54975281d14c56381894f8f9dc0876df606f497405c8680092af54e650": {
+      "config": "vmess://eyJhZGQiOiAiMzguOTEuMTA3LjQ5IiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJmOGM4ZGMzZC0wZDM3LTQ2YjAtOGIzNC1hNzIzMjg4MmZjZmUiLCAiaW5zZWN1cmUiOiAiMCIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiXHVkODNjXHVkZjg5IEB2MnJheV9EYWxnaGFrIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
+    },
+    "81318955c717ee606c27f72f5b11f5c426dff3d71b55708802e9139c797961b0": {
+      "config": "vless://80256d6f-7cd3-4a3a-8df6-2981e52551dc@91.107.185.86:16893?security=reality&pbk=dpmXAfLC6-Sf6cPjkQKGx_NliRQRFZ_oUiiPA5ALW0I&host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&fp=chrome&sni=play.google.com&sid=849711f2b99d1176#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
+    },
+    "20012c2c79c27eea7c8928dae882280d6b499d92f6f253f70bbf10d012b5e769": {
+      "config": "vless://b81b4d1b-7f20-48f1-82dc-d24bef898cab@161.97.160.224:443?security=reality&encryption=none&pbk=33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision-udp443&sni=passport.yandex.ru&sid=e6#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
+    },
+    "9cda23b3c36acdcce09e06116e63bdd9f3476228477479f92ee0d491ba621378": {
+      "config": "vmess://eyJhZGQiOiI2Ny4yMjAuOTUuMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiLz9UZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoiVGVsZWdyYW0g8J+RifCfj7wgQHBsYW5CX25ldCAg4oCiIDA4Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiJub25lIiwidiI6IjIiLCJ2Y24iOiIifQ==#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
+      "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
+    },
+    "be5c857d9f563c67e3e8231fab055921c7c452901f3e93b623d346fb9c5547bb": {
+      "config": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=random&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#Telegram%20%40iR_Xray",
+      "created_at": 1796715388,
       "source": "https://raw.githubusercontent.com/mahsanet/MahsaFreeConfig/refs/heads/main/mtn/sub_1.txt"
     }
   }
